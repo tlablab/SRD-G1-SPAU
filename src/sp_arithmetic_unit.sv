@@ -21,7 +21,7 @@ module sp_arithmetic_unit
     input  cmp_opcodes_t   cmp_op,
     input  bit_opcodes_t   bit_op,
     input  logic           sat,
-    output logic [31:0]    FP32_out,
+    output logic [31:0]    val32_out,
     output logic [4:0]     dst_reg_out,
     output logic           exec_mask_out,
     output logic           valid_out
